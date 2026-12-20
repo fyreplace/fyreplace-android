@@ -345,5 +345,6 @@ dependencies {
     ksp(libs.androidx.hilt.compiler)
     ksp(libs.glide.compiler)
     ksp(libs.hilt.compiler)
+    ksp(libs.kotlin.metadata.jvm)
     ksp(libs.moshi.compiler)
 }
